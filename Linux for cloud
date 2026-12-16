@@ -1,0 +1,91 @@
+# Linux in Cloud Engineering
+
+## 1. Introduction
+
+Linux is an open-source operating system widely used in cloud computing, server management and enterprise infrastructure.
+
+Cloud engineers use Linux to manage servers, deploy applications, automate tasks and monitor system resources.
+
+## 2. Why Linux Is Used in Cloud Computing
+
+Linux is widely preferred in cloud environments for several reasons:
+
+1. **Open Source:** Linux is open source, making it flexible and cost-effective.
+2. **Lightweight:** Many Linux distributions use fewer system resources, making them suitable for cloud servers.
+3. **Security:** Linux provides user permissions, authentication and file access controls.
+4. **Automation:** Shell scripting allows engineers to automate repetitive administrative tasks.
+5. **Remote Management:** SSH allows engineers to securely access and manage remote servers.
+6. **Cloud Compatibility:** Linux is supported by major cloud platforms such as AWS, Azure and Google Cloud.
+
+## 3. How Linux Is Used in AWS EC2
+
+Amazon EC2 (Elastic Compute Cloud) provides virtual servers in the AWS cloud.
+
+When launching an EC2 instance, users select an Amazon Machine Image (AMI). An AMI provides the operating system and configuration required to launch the instance.
+
+Examples of Linux AMIs include:
+
+- Amazon Linux
+- Ubuntu Server
+- Red Hat Enterprise Linux
+
+After launching an instance with a Linux AMI, the EC2 virtual machine runs that Linux operating system.
+
+Cloud engineers can remotely connect to the instance using SSH and manage it through the Linux command line.
+
+## 4. How Cloud Engineers Use Linux on EC2
+
+Linux is used on EC2 instances for:
+
+- Installing and configuring software.
+- Hosting web applications and APIs.
+- Managing users and permissions.
+- Monitoring CPU, memory and disk usage.
+- Managing background services.
+- Checking system logs.
+- Automating administrative tasks.
+- Troubleshooting server issues.
+
+## 5. Important Linux Commands for Cloud Engineers
+
+| Command | Purpose |
+|---|---|
+| `pwd` | Displays the current directory |
+| `ls` | Lists files and directories |
+| `cd` | Changes the directory |
+| `mkdir` | Creates a directory |
+| `whoami` | Displays the current user |
+| `free -h` | Displays memory usage |
+| `df -h` | Displays disk usage |
+| `top` | Monitors running processes |
+| `systemctl` | Manages system services |
+| `sudo` | Executes commands with elevated privileges |
+| `ssh` | Connects to remote servers |
+
+## 6. SSH and Remote Server Management
+
+SSH (Secure Shell) is a protocol used to securely connect to remote machines.
+
+For example, an engineer can connect to an Ubuntu EC2 instance using:
+
+```bash
+ssh -i my-key.pem ubuntu@<EC2-PUBLIC-IP>
+```
+
+Once connected, commands are executed on the remote EC2 instance rather than the local computer.
+
+## 7. Conclusion
+
+Linux is an important foundation of cloud engineering because it enables efficient server management, application deployment, automation and remote administration.
+
+Understanding Linux commands, file permissions, networking, SSH and service management is essential for working with cloud infrastructure.
+
+---
+
+**Learning Progress:** – Linux in Cloud Computing
+
+**Next Learning Goals:**
+- Understand AWS IAM.
+- Learn EC2 fundamentals.
+- Practise Linux server administration.
+- Explore SSH connectivity and remote server management.
