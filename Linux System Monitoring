@@ -1,0 +1,176 @@
+# Linux System Monitoring
+
+## 1. Introduction
+
+System monitoring is the process of checking and analysing the performance and health of a computer system.
+
+In cloud computing, Linux system monitoring helps cloud engineers ensure that servers are running efficiently and identify performance issues.
+
+Important resources monitored include:
+
+- CPU usage
+- Memory (RAM) usage
+- Disk space
+- Running processes
+- Network activity
+- System uptime
+
+## 2. Linux System Monitoring Commands
+
+### A. CPU and Process Monitoring
+
+**1. top**
+
+Displays real-time information about running processes and system resource usage.
+
+```bash
+top
+```
+
+It displays CPU usage, memory usage, process IDs and running processes.
+
+Press `q` to exit.
+
+**2. htop**
+
+Provides an interactive and user-friendly view of running processes.
+
+```bash
+htop
+```
+
+Installation on Ubuntu:
+
+```bash
+sudo apt install htop
+```
+
+**3. ps aux**
+
+Displays currently running processes.
+
+```bash
+ps aux
+```
+
+### B. Memory Monitoring
+
+**4. free -h**
+
+Displays RAM and swap memory usage in human-readable format.
+
+```bash
+free -h
+```
+
+It shows total, used, free and available memory.
+
+### C. Disk Monitoring
+
+**5. df -h**
+
+Displays disk space usage across mounted filesystems.
+
+```bash
+df -h
+```
+
+**6. du -sh**
+
+Displays the total size of a specified directory.
+
+```bash
+du -sh /var/log
+```
+
+### D. System Uptime and Performance
+
+**7. uptime**
+
+Displays how long the system has been running and its load averages.
+
+```bash
+uptime
+```
+
+**8. vmstat**
+
+Displays information about processes, memory, CPU and system activity.
+
+```bash
+vmstat 1
+```
+
+This updates the output every second.
+
+### E. Network Monitoring
+
+**9. ip addr**
+
+Displays network interfaces and their IP addresses.
+
+```bash
+ip addr
+```
+
+**10. ss -tuln**
+
+Displays listening TCP and UDP ports.
+
+```bash
+ss -tuln
+```
+
+## 3. Practical Monitoring Scenario
+
+Suppose an AWS EC2 Linux server is experiencing slow performance.
+
+A cloud engineer can investigate using these commands:
+
+| Problem | Command |
+|---|---|
+| High CPU usage | `top` |
+| High RAM usage | `free -h` |
+| Low disk space | `df -h` |
+| Large log directory | `du -sh /var/log` |
+| Running processes | `ps aux` |
+| System load | `uptime` |
+| Listening ports | `ss -tuln` |
+
+These commands help identify possible causes of server performance problems.
+
+## 4. Linux Monitoring and AWS CloudWatch
+
+Linux provides command-line tools for checking system performance directly on a server.
+
+Amazon CloudWatch provides monitoring and observability for AWS resources.
+
+CloudWatch can monitor metrics such as:
+
+- EC2 CPU utilisation
+- Network activity
+- Instance status checks
+- Memory utilisation (with the CloudWatch Agent configured)
+- Disk utilisation (with the CloudWatch Agent configured)
+
+Linux monitoring commands and CloudWatch work together to help cloud engineers monitor and troubleshoot infrastructure.
+
+## 5. Conclusion
+
+System monitoring is an important Linux skill for cloud engineers.
+
+Commands such as `top`, `free`, `df`, `ps` and `uptime` help engineers monitor system resources, identify performance issues and maintain server health.
+
+Understanding these commands is useful when managing Linux servers on AWS EC2.
+
+---
+
+**Learning Topic:** Linux System Monitoring
+
+**Category:** Cloud Engineering / Linux Administration
+
+**Next Learning Goals:**
+- Linux file permissions
+- Linux user management
+- Linux process management
+- Linux service management
