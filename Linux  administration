@@ -1,0 +1,66 @@
+# Linux Administration Fundamentals
+
+## Learning Objectives
+- Understand Linux Administration and its importance in Cloud Computing.
+- Learn the responsibilities of a Linux System Administrator.
+- Understand Root users, regular users and sudo privileges.
+- Explore Linux service management using systemctl.
+- Understand real-world Linux administration in AWS EC2 environments.
+
+## 1. Introduction to Linux Administration
+Linux Administration involves managing, maintaining, monitoring and securing Linux-based systems.
+
+## 2. Responsibilities of a Linux Administrator
+- User and Group Management
+- File and Permission Management
+- Service Management
+- System Monitoring
+- Storage Management
+- Security and Access Management
+
+## 3. Root User and sudo
+- Root is the superuser with extensive administrative privileges.
+- Regular users have limited permissions.
+- sudo allows authorized users to execute commands with elevated privileges.
+
+Example:
+```bash
+sudo apt update
+```
+
+## 4. Linux Service Management
+
+Linux uses systemd on many distributions to manage services.
+
+Important commands:
+
+```bash
+systemctl status ssh
+sudo systemctl start apache2
+sudo systemctl stop apache2
+sudo systemctl restart apache2
+sudo systemctl enable apache2
+sudo systemctl disable apache2
+```
+
+## 5. Real-World Cloud Engineering Application
+
+When an application hosted on an AWS EC2 Linux instance becomes unavailable, a Cloud Engineer may:
+1. Connect through SSH.
+2. Check the application service status.
+3. Monitor CPU and memory utilization.
+4. Check available disk space.
+5. Inspect system and application logs.
+6. Troubleshoot and restore the service.
+
+## Key Takeaways
+- Linux Administration is essential for managing cloud infrastructure.
+- User permissions help maintain server security.
+- systemctl is used to manage systemd services.
+- Monitoring and troubleshooting are important Cloud Engineering responsibilities.
+
+## Next Learning Goals
+- User and Group Management
+- Linux File Permissions
+- Process Management
+- System Monitoring and Troubleshooting
