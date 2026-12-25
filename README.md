@@ -1,48 +1,82 @@
 # 🐧 Linux Basics
 
-**My Linux Learning Journey | Cloud Engineering Preparation**
+### Linux Administration | System Fundamentals | Cloud Engineering
 
-Welcome to my Linux Basics repository! This repository documents my journey of learning Linux, understanding operating system fundamentals, and developing practical Linux administration skills for cloud computing.
+Welcome to my **Linux Basics** repository!
 
-Linux is one of the most widely used operating systems in cloud infrastructure. My goal is to build a strong foundation in Linux and understand how it powers cloud servers, particularly AWS EC2 instances.
+This repository documents my hands-on learning journey with Linux as part of my preparation for a career in **Cloud Engineering**.
+
+My focus is on understanding Linux fundamentals, learning system administration, practising essential commands, and exploring how Linux powers cloud infrastructure and AWS EC2 instances.
 
 ---
 
 ## 🎯 Learning Objectives
 
-- Understand Linux fundamentals and operating system architecture.
-- Learn the Linux file system hierarchy.
-- Explore essential Linux commands and their practical applications.
-- Understand Linux users, groups, and permissions.
-- Learn file and directory management.
-- Explore Linux system monitoring and administration.
-- Understand why Linux is widely used in cloud computing.
-- Learn how Linux works with AWS EC2 instances.
-- Develop basic server administration and troubleshooting skills.
+- Understand Linux operating system fundamentals and architecture.
+- Explore the Linux file system hierarchy.
+- Learn essential Linux commands.
+- Manage files, directories, users, and permissions.
+- Understand process management and system monitoring.
+- Develop Linux administration and troubleshooting skills.
+- Understand Linux in cloud computing environments.
+- Learn remote server management and SSH connectivity.
 
-## 📚 Topics Covered
+## 📚 Topics & Documentation
 
-| No. | Topic | Status |
+| No. | Topic | Documentation |
 |---|---|---|
-| 01 | Linux Fundamentals | ✅ Completed |
-| 02 | Linux Architecture | ✅ Completed |
-| 03 | Linux File System Hierarchy | ✅ Completed |
-| 04 | Linux Administration Fundamentals | ✅ Completed |
-| 05 | Essential Linux Commands | 📖 Learning |
-| 06 | File and Directory Management | 📖 Learning |
-| 07 | Users and Permissions | 📌 Upcoming |
-| 08 | System Monitoring | 📌 Upcoming |
-| 09 | Linux in Cloud Computing | 📌 Upcoming |
-| 10 | Linux on AWS EC2 | 📌 Upcoming |
-| 11 | SSH and Remote Server Management | 📌 Upcoming |
+| 01 | Linux Basic Commands | `01-basic-commands.md` |
+| 02 | File Permissions | `02-file-permissions.md` |
+| 03 | User Management | `03-user-management.md` |
+| 04 | File Searching | `04-file-search.md` |
+| 05 | Text Processing | `05-text-processing.md` |
+| 06 | Process Management | `06-process-management.md` |
+| 07 | Linux Administration | Administration notes |
+| 08 | Linux System Monitoring | System monitoring notes |
+| 09 | Linux for Cloud Computing | Cloud-related Linux notes |
+| 10 | Linux Fundamentals, Architecture & File System | Fundamentals documentation |
 
-## 🛠️ Tools & Technologies
+## 🛠️ Technologies & Tools
 
 - **Operating System:** Linux
 - **Cloud Platform:** Amazon Web Services (AWS)
 - **Version Control:** Git & GitHub
 - **Documentation:** Markdown
-- **Focus Areas:** Linux Administration, Cloud Computing, Server Management
+- **Areas of Focus:** Linux Administration, System Monitoring, Cloud Infrastructure
+
+## ☁️ Linux in Cloud Computing
+
+Linux is widely used in cloud infrastructure because of its flexibility, stability, security, and ability to support server-based workloads.
+
+As part of my cloud engineering preparation, I am exploring:
+
+- How Linux-based AWS EC2 instances work.
+- Managing and monitoring cloud servers.
+- Understanding system resources and running processes.
+- Managing users and file permissions.
+- Remote server access using SSH.
+- Basic Linux server administration and troubleshooting.
+
+## 📈 Learning Roadmap
+
+- [x] Linux Fundamentals
+- [x] Linux Architecture
+- [x] Linux File System Hierarchy
+- [x] Essential Linux Commands
+- [x] File Permissions
+- [x] User Management
+- [x] File Searching
+- [x] Text Processing
+- [x] Process Management
+- [x] Linux Administration Fundamentals
+- [x] System Monitoring Fundamentals
+- [x] Linux in Cloud Computing
+- [ ] Linux Networking
+- [ ] Disk and Storage Management
+- [ ] Linux Services and Systemd
+- [ ] SSH and Remote Server Management
+- [ ] Linux Server Troubleshooting
+- [ ] Practical Linux Administration on AWS EC2
 
 ## 📂 Repository Structure
 
@@ -50,45 +84,33 @@ Linux is one of the most widely used operating systems in cloud infrastructure. 
 Linux-basics/
 │
 ├── README.md
-├── Linux-Fundamentals.md
-├── Linux-Architecture.md
-├── Linux-File-System-Hierarchy.md
-└── Linux-Administration.md
+│
+├── 01-basic-commands.md
+├── 02-file-permissions.md
+├── 03-user-management.md
+├── 04-file-search.md
+├── 05-text-processing.md
+├── 06-process-management.md
+│
+├── Linux Administration
+├── Linux System Monitoring
+├── Linux for cloud
+│
+└── linux-fundamentals-architecture-filesystem.md
 ```
 
-*More documentation, practical exercises, and learning resources will be added as I progress.*
+*The repository will continue to grow as I add more documentation and practical exercises.*
 
-## ☁️ Why Linux for Cloud Engineering?
+## 🎯 My Goal
 
-Linux plays an important role in modern cloud infrastructure. Many cloud servers, virtual machines, web servers, and enterprise applications run on Linux.
+My goal is to develop practical Linux administration skills and become confident in managing Linux-based servers and cloud infrastructure.
 
-Understanding Linux will help me:
-
-- Manage cloud-based virtual machines.
-- Navigate and administer remote servers.
-- Monitor system performance and resources.
-- Manage users, permissions, and processes.
-- Troubleshoot common server issues.
-- Work confidently with AWS EC2 instances.
-
-## 📈 My Learning Approach
-
-I believe in learning by understanding concepts and applying them practically.
-
-This repository will continuously evolve with:
-
-- Technical documentation.
-- Linux commands and their explanations.
-- Practical exercises.
-- Troubleshooting notes.
-- Cloud-related Linux concepts.
-
-## 🎯 Long-Term Goal
-
-To develop strong Linux administration skills and become confident in managing Linux-based cloud infrastructure as part of my journey toward becoming a **Cloud Engineer**.
+I believe in learning through documentation, practical exercises, and consistent improvement rather than simply memorising commands.
 
 ---
 
-**Learning consistently. Documenting everything. Building towards the cloud. ☁️**
+**Learn. Practise. Document. Improve. ☁️**
 
-*Maintained by [Krupa Patil](https://github.com/KrupaPatil19)*
+Maintained by **[Krupa Patil](https://github.com/KrupaPatil19)**
+
+*Part of my journey towards becoming a Cloud Engineer.*
